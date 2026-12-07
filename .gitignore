@@ -1,0 +1,8 @@
+# local dev server artifacts
+node_modules/
+package.json
+package-lock.json
+
+# OS junk
+Thumbs.db
+.DS_Store
